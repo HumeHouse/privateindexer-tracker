@@ -1,6 +1,6 @@
 fastapi~=0.168.2
 uvicorn[standard]~=0.56.0
-python-multipart~=0.0.34
+python-multipart~=0.0.37
 aiomysql~=0.3.2
 redis[hiredis]~=8.2.0
 pydantic~=2.14.4
